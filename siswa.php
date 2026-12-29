@@ -54,6 +54,5 @@ $hasil = mysqli_query($koneksi, $query);
         }
         ?>
     </table>
-
 </body>
 </html>

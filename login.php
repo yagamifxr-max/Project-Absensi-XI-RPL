@@ -9,8 +9,13 @@ if (isset($_SESSION['id_user'])) {
 
 <!DOCTYPE html>
 <html>
+<<<<<<< HEAD
 <head>
     <title>Login Guru</title>
+=======
+    <head>
+        <title>Login Guru</title>
+>>>>>>> d29d61118fc70c98ed11498075f40f99cbfa4f2e
 </head>
 <body>
     <h2>Login Guru</h2>
