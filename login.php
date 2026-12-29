@@ -1,6 +1,8 @@
 <?php
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
 include 'koneksi.php';
-if (!isset($_SESSION['id_user'])) {
+if (isset($_SESSION['id_user'])) {
     header("locatuon: index.php");
     exit;
 }
