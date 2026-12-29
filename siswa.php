@@ -16,7 +16,7 @@ $hasil = mysqli_query($koneksi, $query);
     <a href="index.php">Dashboard</a> |
     <a href="logout.php">Logout</a>
     <br><br>
-    
+
     <a href="tambah_siswa.php">+ Tambah Siswa</a>
     <br><br>
 
@@ -27,15 +27,14 @@ $hasil = mysqli_query($koneksi, $query);
             <th>Nama Siswa</th>
             <th>Kelas</th>
             <th>Aksi</th>
-</tr>
+        </tr>
 
-<?php
+        <?php
         $no = 1;
 
         if (mysqli_num_rows($hasil) > 0) {
             while ($data = mysqli_fetch_assoc($hasil)) {
         ?>
-
         <tr>
             <td><?php echo $no++; ?></td>
             <td><?php echo htmlspecialchars($data['nis']); ?></td>
@@ -46,7 +45,6 @@ $hasil = mysqli_query($koneksi, $query);
                 <a href="hapus_siswa.php?id=<?php echo $data['id_siswa']; ?>" onclick="return confirm('Yakin ingin menghapus siswa ini?')">Hapus</a>
             </td>
         </tr>
-
         <?php
             }
         } else {

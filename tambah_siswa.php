@@ -1,4 +1,3 @@
-
 <?php
 include 'koneksi.php';
 include 'auth.php';
@@ -19,7 +18,7 @@ include 'auth.php';
         <input type="text" name="nis" required><br><br>
 
         <label>Nama Siswa</label><br>
-        <input type="text" name="nama_siswa" required> <br><br>
+        <input type="text" name="nama_siswa" required><br><br>
 
         <label>Kelas</label><br>
         <input type="text" name="kelas" required><br><br>
@@ -29,5 +28,6 @@ include 'auth.php';
 
     <br>
     <a href="siswa.php">Kembali</a>
+
 </body>
 </html>
