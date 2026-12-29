@@ -2,7 +2,7 @@
 include 'koneksi.php';
 include 'auth.php';
 
-$hari_ini = data(l);
+$hari_ini = date('l');
 $daftar_hari = [
     'Monday' => 'Senin',
     'Tuesday' => 'Selasa',
@@ -14,7 +14,8 @@ $daftar_hari = [
 ];
 
 $hari = $daftar_hari[$hari_ini];
-$query = "SELECT * FROM jadwal WHERE hari = '$hari'";
+$id_guru = $_SESSION['id_user'];
+$query = "SELECT * FROM jadwal WHERE hari = '$hari' AND id_guru = '$id_guru'";
 $hasil = mysqli_query($koneksi, $query);
 ?>
 

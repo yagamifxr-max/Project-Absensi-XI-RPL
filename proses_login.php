@@ -1,9 +1,9 @@
 <?php
 include 'koneksi.php';
-if (isset($_POST['login']) {
-    $username = mysqli-real-escape_string($koneksi, $_POST['username']);
+if (isset($_POST['login'])) {
+    $username = mysqli_real_escape_string($koneksi, $_POST['username']);
     $password = $_POST['password'];
-    $query = "SELECT *FORM users WHERE username = '$username'";
+    $query = "SELECT * FROM users WHERE username = '$username'";
     $hasil = mysqli_query($koneksi, $query);
 
     if (mysqli_num_rows($hasil) > 0) {
