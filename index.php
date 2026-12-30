@@ -32,9 +32,17 @@ $hasil = mysqli_query($koneksi, $query);
             font-family: Arial, sans-serif;
         }
 
+        h1 {
+           border-bottom: #013230 2px solid;
+        }
+
+        p {
+            margin-top: 4px;
+        }
+
         body {
             min-height: 100vh;
-            background-color: #eef4f3;
+            background-color: #f3ebdd;
             color: #1f3d3b;
             padding: 24px 16px;
         }
@@ -73,6 +81,7 @@ $hasil = mysqli_query($koneksi, $query);
             color: #d6e7e5;
             line-height: 1.4;
             overflow-wrap: anywhere;
+            margin-top: 4px;
         }
 
         .btn-logout {
@@ -86,6 +95,7 @@ $hasil = mysqli_query($koneksi, $query);
             flex-shrink: 0;
             white-space: nowrap;
             display: inline-block;
+            margin-top: 10px;
         }
 
         .btn-logout:hover {
@@ -162,6 +172,14 @@ $hasil = mysqli_query($koneksi, $query);
             color: #475569;
             padding: 18px;
         }
+
+        .second-card {
+            margin-top: 20px;
+            background-color: #ffffff;
+            padding: 22px 24px;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(1, 50, 48, 0.08);
+        }
         </style>
 </head>
 <body>
@@ -173,19 +191,6 @@ $hasil = mysqli_query($koneksi, $query);
         </div>
              <a class="btn-logout" href="logout.php">Logout</a>
     </div>
-=======
-<head>
-    <title>Dashboard Absensi</title>
-</head>
-<body>
-
-    <h1>Dashboard Absensi</h1>
-
-    <p>Selamat datang, <?php echo $_SESSION['nama_guru']; ?>!</p>
-
-    <a href="logout.php">Logout</a>
-    <hr>
-
 <div class="section-card">
     <h2>Menu Aplikasi</h2>
     <nav class="menu-nav">
@@ -196,16 +201,8 @@ $hasil = mysqli_query($koneksi, $query);
     </nav>
 </div>
 
-<div class="section-card">
-=======
 
-    <a href="siswa.php">Data Siswa</a> |
-    <a href="jadwal.php">Jadwal Pelajaran</a> |
-    <a href="absen.php">Absensi</a> |
-    <a href="rekap.php">Rekap Absensi</a>
-
-    <hr>
-
+    <div class="second-card">
     <h2>Jadwal Hari Ini (<?php echo $hari; ?>)</h2>
     <div class="table-wrap">
     <table border="1" cellpadding="8" cellspacing="0">
@@ -238,6 +235,7 @@ $hasil = mysqli_query($koneksi, $query);
         ?>
 
         </table>
+        </div>
     </div>
 </div>
 </div>

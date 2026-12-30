@@ -23,13 +23,13 @@ include 'auth.php';
 </select><br><br>
 
 <label>Jam Mulai</label><br>
-<imput type="time" name="jam_mulai" required><br><br>
+<input type="time" name="jam_mulai" required><br><br>
 <label>Jam Selesai</label><br>
-<imput type="time" name="jam_Selesai" required><br><br>
+<input type="time" name="jam_selesai" required><br><br>
 <label>Kelas</label><br>
-<imput type="text" name="kelas" required><br><br>
+<input type="text" name="kelas" required><br><br>
 <label>Mata Pelajaran</label><br>
-<imput type="text" name="mapel" required><br><br>
+<input type="text" name="mapel" required><br><br>
 
 <button type="submit" name="tambah">Simpan Jadwal</button>
 </form>

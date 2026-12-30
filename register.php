@@ -25,7 +25,7 @@ if (isset($_SESSION['id_user'])) {
             display: flex;
             justify-content: center;
             align-items: center;
-            background-color: #f1f5f9;
+            background-color: #f3ebdd;
             padding: 20px;
         }
 

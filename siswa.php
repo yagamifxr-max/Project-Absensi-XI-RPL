@@ -10,15 +10,58 @@ $hasil = mysqli_query($koneksi, $query);
 <html>
 <head>
     <title>Data Siswa</title>
+    <style>
+
+         * {
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #f3ebdd;
+            color: #1f3d3b;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        h1 {
+            border-bottom: 2px solid #1f3d3b;
+        }
+
+        .display {
+          display: flex;
+          align-items: center;
+          gap:12px;
+          margin: 16px 0;
+        }
+
+        .a {
+          text-decoration: none;
+          color: #eef4f3;
+          padding: 10px 15px;
+          background-color: #1f3d3b;
+          border-radius: 6px;
+          font-weight: bold;
+          cursor: pointer;
+        }
+
+        .a:hover {
+          background-color: #024946;
+        }
+
+        .a-logout {
+        
+        }
+    </style>
 </head>
 <body>
     <h1>Data Siswa</h1>
-    <a href="index.php">Dashboard</a> |
-    <a href="logout.php">Logout</a>
-    <br><br>
-
-    <a href="tambah_siswa.php">+ Tambah Siswa</a>
-    <br><br>
+    <div class="display">
+    <a class="a" href="index.php">Dashboard</a> 
+    <a class="a a-logout" href="logout.php">Logout</a>
+    <a class="a" href="tambah_siswa.php">Tambah Siswa +</a>
+    </div>
 
     <table border="1" cellpadding="8" cellspacing="0">
         <tr>
