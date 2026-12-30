@@ -3,6 +3,7 @@ include 'koneksi.php';
 include 'auth.php';
 
 $hari_ini = date('l');
+
 $daftar_hari = [
     'Monday' => 'Senin',
     'Tuesday' => 'Selasa',
@@ -15,6 +16,7 @@ $daftar_hari = [
 
 $hari = $daftar_hari[$hari_ini];
 $id_guru = $_SESSION['id_user'];
+
 $query = "SELECT * FROM jadwal WHERE hari = '$hari' AND id_guru = '$id_guru'";
 $hasil = mysqli_query($koneksi, $query);
 ?>
@@ -171,6 +173,18 @@ $hasil = mysqli_query($koneksi, $query);
         </div>
              <a class="btn-logout" href="logout.php">Logout</a>
     </div>
+=======
+<head>
+    <title>Dashboard Absensi</title>
+</head>
+<body>
+
+    <h1>Dashboard Absensi</h1>
+
+    <p>Selamat datang, <?php echo $_SESSION['nama_guru']; ?>!</p>
+
+    <a href="logout.php">Logout</a>
+    <hr>
 
 <div class="section-card">
     <h2>Menu Aplikasi</h2>
@@ -183,6 +197,15 @@ $hasil = mysqli_query($koneksi, $query);
 </div>
 
 <div class="section-card">
+=======
+
+    <a href="siswa.php">Data Siswa</a> |
+    <a href="jadwal.php">Jadwal Pelajaran</a> |
+    <a href="absen.php">Absensi</a> |
+    <a href="rekap.php">Rekap Absensi</a>
+
+    <hr>
+
     <h2>Jadwal Hari Ini (<?php echo $hari; ?>)</h2>
     <div class="table-wrap">
     <table border="1" cellpadding="8" cellspacing="0">
@@ -213,10 +236,11 @@ $hasil = mysqli_query($koneksi, $query);
             echo "<tr><td colspan='5'>Tidak ada jadwal hari ini.</td></tr>";
         }
         ?>
+
         </table>
     </div>
 </div>
 </div>
-      
+    </table>
 </body>
 </html>
