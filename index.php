@@ -193,6 +193,19 @@ $hasil = mysqli_query($koneksi, $query);
         </div>
              <a class="btn-logout" href="logout.php">Logout</a>
     </div>
+
+<head>
+    <title>Dashboard Absensi</title>
+</head>
+<body>
+
+    <h1>Dashboard Absensi</h1>
+
+    <p>Selamat datang, <?php echo $_SESSION['nama_guru']; ?>!</p>
+
+    <a href="logout.php">Logout</a>
+    <hr>
+
 <div class="section-card">
     <h2>Menu Aplikasi</h2>
     <nav class="menu-nav">
@@ -203,6 +216,15 @@ $hasil = mysqli_query($koneksi, $query);
     </nav>
 </div>
 
+<div class="section-card">
+
+
+    <a href="siswa.php">Data Siswa</a> |
+    <a href="jadwal.php">Jadwal Pelajaran</a> |
+    <a href="absen.php">Absensi</a> |
+    <a href="rekap.php">Rekap Absensi</a>
+
+    <hr>
 
     <div class="second-card">
     <h2>Jadwal Hari Ini (<?php echo $hari; ?>)</h2>

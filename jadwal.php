@@ -96,7 +96,10 @@ $hasil = mysqli_query($koneksi, $query);
             <th>Jam Selesai</th>
             <th>Kelas</th>
             <th>Mata Pelajaran</th>
+
         </tr>
+            <th>Aksi</th>
+</tr>
 
 <?php
 $no = 1;
@@ -110,11 +113,16 @@ if (mysqli_num_rows($hasil) > 0) {
     <td><?php echo htmlspecialchars($data['jam_selesai']); ?></td>
     <td><?php echo htmlspecialchars($data['kelas']); ?></td>
     <td><?php echo htmlspecialchars($data['mapel']); ?></td>
+    <td>
+        <a href="edit_jadwal.php?id=<?php echo $data['id_jadwal']; ?>">Edit</a> |
+        <a href="hapus_jadwal.php?id=<?php echo $data['id_jadwal']; ?>" onclick="return confirm('Yakin ingin menghapus jadwal ini?')">Hapus</a>
+    </td>
 </tr>
+
 <?php
     }
 } else {
-    echo "<tr><td colspan='6'>Belum ada jadwal.</td></tr>";
+    echo "<tr><td colspan='7'>Belum ada jadwal.</td></tr>";
 }
 ?>
 </table>
