@@ -32,12 +32,14 @@ $hasil = mysqli_query($koneksi, $query);
             font-family: Arial, sans-serif;
         }
 
-        h1 {
-           border-bottom: #013230 2px solid;
-        }
+      
 
         p {
             margin-top: 4px;
+        }
+
+        h2 {
+            margin-bottom: 14px;
         }
 
         body {
@@ -230,7 +232,7 @@ $hasil = mysqli_query($koneksi, $query);
         <?php
             }
         } else {
-            echo "<tr><td colspan='5'>Tidak ada jadwal hari ini.</td></tr>";
+            echo "<tr><td colspan='5' class='empty-row'>Tidak ada jadwal hari ini.</td></tr>";
         }
         ?>
 

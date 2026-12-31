@@ -18,7 +18,7 @@ include 'auth.php';
 
          body {
                 min-height: 100vh;  
-                background-color: #f1f5f9;;      
+                background-color: #f3ebdd;      
         }
 
         h1 {

@@ -25,9 +25,7 @@ $hasil = mysqli_query($koneksi, $query);
             flex-direction: column;
         }
         
-        h1 {
-            border-bottom: 2px solid #1f3d3b;
-        }
+        
 
         .display {
           display: flex;
@@ -53,6 +51,45 @@ $hasil = mysqli_query($koneksi, $query);
         .a-logout {
         
         }
+
+        .table{
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        th, td {
+            padding: 12px 12px;
+            text-align: left;
+            border-bottom: 1px solid #e2dacb;
+        }
+
+        th {
+            background-color: #1f3d3b;
+            color: #eef4f3;
+        }
+
+         td {
+         background-color: #faf7f0; /* belang krem sangat tipis di baris genap */
+        }
+
+        td a {
+            color: #1f3d3b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        td a:hover {
+            text-decoration: underline;
+        }
+
+        td a{
+            display: flex;
+            justify-content: space-around;
+        }
+
     </style>
 </head>
 <body>
@@ -60,10 +97,10 @@ $hasil = mysqli_query($koneksi, $query);
     <div class="display">
     <a class="a" href="index.php">Dashboard</a> 
     <a class="a a-logout" href="logout.php">Logout</a>
-    <a class="a" href="tambah_siswa.php">Tambah Siswa +</a>
+    <a class="a" href="tambah_siswa.php">Tambah Siswa</a>
     </div>
 
-    <table border="1" cellpadding="8" cellspacing="0">
+    <table>
         <tr>
             <th>No</th>
             <th>NIS</th>
@@ -84,7 +121,7 @@ $hasil = mysqli_query($koneksi, $query);
             <td><?php echo htmlspecialchars($data['nama_siswa']); ?></td>
             <td><?php echo htmlspecialchars($data['kelas']); ?></td>
             <td>
-                <a href="edit_siswa.php?id=<?php echo $data['id_siswa']; ?>">Edit</a> |
+                <a href="edit_siswa.php?id=<?php echo $data['id_siswa']; ?>">Edit</a> 
                 <a href="hapus_siswa.php?id=<?php echo $data['id_siswa']; ?>" onclick="return confirm('Yakin ingin menghapus siswa ini?')">Hapus</a>
             </td>
         </tr>
