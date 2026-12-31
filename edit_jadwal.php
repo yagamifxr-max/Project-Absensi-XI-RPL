@@ -1,5 +1,5 @@
 <?php
-include 'kineksi.php';
+include 'koneksi.php';
 include 'auth.php';
 
 $id_edit = $_GET['id'];
