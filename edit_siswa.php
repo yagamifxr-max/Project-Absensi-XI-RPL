@@ -25,9 +25,11 @@ $data = mysqli_fetch_assoc($hasil);
 <head>
     <meta charset="UTF-8">
     <title>Edit Siswa</title>
+    <link rel="stylesheet" href="edit_siswa.css">
 </head>
 <body>
     <h1>Edit Data Siswa</h1>
+    <div class="form">
     <form action="proses_edit_siswa.php" method="POST">
 
         <input type="hidden" name="id_siswa" value="<?php echo $data['id_siswa']; ?>">
@@ -43,5 +45,6 @@ $data = mysqli_fetch_assoc($hasil);
 
         <button type="submit" name="edit">Simpan Perubahan</button>
     </form>
+    </div>
 </body>
 </html>
